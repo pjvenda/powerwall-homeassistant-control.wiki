@@ -28,6 +28,8 @@ Source: [Hold charge](../../scripts/hold_charge.yaml)
 
 ### Force export\*
 
+This mode relies on a utility rate plan on the app with a 'sell price' at least higher than the 'buy price' at the time you wish to export. In my case the sell price is over twice as high as the buy price, which is entirely artificial. But it is the only way I found that *coerces* the Powerwall into exporting to the grid. The way to control grid exports in addition to having the utility rate plan (maybe you don't always want to export, or not for the full period in which the utility rate plan makes this favourable...) is to switch the Powerwall's 'Energy exports' between 'Everything' and 'Solar'.
+
 Source: [Force export](../../scripts/force_export.yaml)
 
 | HA name | Description |
