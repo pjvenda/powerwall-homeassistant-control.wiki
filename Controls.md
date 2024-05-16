@@ -60,7 +60,7 @@ Energy providers will often provide time-dependent tariffs, usually in the shape
 
 Therefore, manually set schedules are required for automations, which is my case. Your automations may require other inputs for taking decisions.
 
-### Octopus Low Rate Schedule
+### Low Rate Schedule
 
 Schedule that defines time periods when provider tariff is cheap or expensive, similar to an economy tariff. Used to control an automation that enables charging of the battery at the cheap rate period [Octopus Tariff Battery Mode Control](../blob/main/automations/tariff_mode_control.yaml).
 
