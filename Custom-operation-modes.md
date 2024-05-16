@@ -1,6 +1,6 @@
 ## Operation modes
 
-To achieve this, I have developed a list of **scripts** that expand what the Tesla app provides in terms of operation modes. The scripts can operate There are individual scripts that setup the Powerwall up to operate as follows:
+This is a list of **scripts** that expand what the Tesla app provides in terms of operation modes. The scripts can operated directly or via a [selector and an automation](Automations#custom-operation-mode-selector).
 
 ### Force grid charge
 
