@@ -17,7 +17,7 @@ These are **input_boolean** helper entities.
 
 ### Selector
 
-This selector helper entity can be used to query which custom mode the Powerwall is currently set to, but also, changing it triggers the [`automation.powerwall_custom_mode_selector_control`](../../automations/custom_mode_selector.yaml) automation, which calls the script corresponding to the selected mode.
+This selector helper entity can be used to query which custom mode the Powerwall is currently set to, but also, changing it triggers the [`automation.powerwall_custom_mode_selector_control`](../../blob/main/automations/custom_mode_selector.yaml) automation, which calls the script corresponding to the selected mode.
 
 | Control | Description | HA name | Affects |
 |---------|-------------|---------|---------|
