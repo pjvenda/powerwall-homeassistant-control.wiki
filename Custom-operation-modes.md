@@ -4,7 +4,7 @@ To achieve this, I have developed a list of **scripts** that expand what the Tes
 
 ### Force grid charge
 
-Source: [Force grid charge](scripts/grid_charge.yaml)
+Source: [Force grid charge](../../scripts/grid_charge.yaml)
 
 | HA name | Description |
 |---------|-------------|
@@ -16,7 +16,7 @@ Source: [Force grid charge](scripts/grid_charge.yaml)
 
 ### Hold charge
 
-Source: [Hold charge](scripts/hold_charge.yaml)
+Source: [Hold charge](../../scripts/hold_charge.yaml)
 
 | HA name | Description |
 |---------|-------------|
@@ -28,7 +28,7 @@ Source: [Hold charge](scripts/hold_charge.yaml)
 
 ### Force export\*
 
-Source: [Force export](scripts/force_export.yaml)
+Source: [Force export](../../scripts/force_export.yaml)
 
 | HA name | Description |
 |---------|-------------|
@@ -40,7 +40,7 @@ Source: [Force export](scripts/force_export.yaml)
 
 ### Time based solar
 
-Source: [Time based solar](scripts/time_based_solar.yaml)
+Source: [Time based solar](../../scripts/time_based_solar.yaml)
 
 | HA name | Description |
 |---------|-------------|
@@ -53,7 +53,7 @@ Source: [Time based solar](scripts/time_based_solar.yaml)
 
 ### Self Powered
 
-Source: [Self powered](scripts/self_powered.yaml)
+Source: [Self powered](../../scripts/self_powered.yaml)
 
 | HA name | Description |
 |---------|-------------|
