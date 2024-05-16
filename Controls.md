@@ -4,7 +4,7 @@ These are **input_boolean** helper entities.
 
 ### Charge Rate Slow
 
-Sets the battery to charge at 1.8kW from the grid
+Sets the battery to charge at 1.8kW from the grid. This is achieved by setting it to 'Self-Powered' mode, setting a high reserve level and having Grid charging enabled.
 
 | HA name | Affects |
 |---------|---------|
@@ -12,7 +12,7 @@ Sets the battery to charge at 1.8kW from the grid
 
 ### Battery Export Charge
 
-Lets the battery dump charge onto the grid
+Lets the battery dump charge onto the grid.
 
 | HA name | Affects |
 |---------|---------|
@@ -20,7 +20,7 @@ Lets the battery dump charge onto the grid
 
 ### Export Solar Surplus
 
-Prioritises exporting of solar energy vs feeding the house (i.e. battery discharges to support house consumption)
+Prioritises exporting of solar energy vs feeding the house (i.e. battery discharges to support house consumption). Just like the 'Force Export' mode, so does the 'Export Solar Surplus' control toggle rely on the 'Utility Rate Plan' being setup with a higher 'sell price' than the 'buy price'. Otherwise the Powerwall will prioritise consuming the solar power generated rather than exporting it.
 
 | HA name | Affects |
 |---------|---------|
