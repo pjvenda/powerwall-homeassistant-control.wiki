@@ -48,7 +48,7 @@ Sets the reserve percentage on scripts that require manipulating this parameter.
 
 ### Battery Custom Modes
 
-This selector helper entity can be used to query which custom mode the Powerwall is currently set to, but also, changing it triggers the [`automation.powerwall_custom_mode_selector_control`](../../blob/main/automations/custom_mode_selector.yaml) automation, which calls the script corresponding to the selected mode.
+This selector helper entity can be used to query which custom mode the Powerwall is currently set to, but also, changing it triggers the [`automation.powerwall_custom_mode_selector_control`](../blob/main/automations/custom_mode_selector.yaml) automation, which calls the script corresponding to the selected mode.
 
 | HA name | Affects |
 |---------|---------|
@@ -62,4 +62,14 @@ Therefore, manually set schedules are required for automations, which is my case
 
 ### Octopus Low Rate Schedule
 
-`schedule.octopus_low_rate_schedule`
+Schedule that defines time periods when provider tariff is cheap or expensive, similar to an economy tariff. Used to control an automation that enables charging of the battery at the cheap rate period [Octopus Tariff Battery Mode Control](../blob/main/automations/tariff_mode_control.yaml).
+
+| HA name | Affects |
+|---------|---------|
+| `schedule.octopus_low_rate_schedule` | `automation.octopus_tariff_battery_mode_control` |
+
+### Battery Export Schedule
+
+| HA name | Affects |
+|---------|---------|
+| `schedule.powerwall_battery_export_schedule` |  |
