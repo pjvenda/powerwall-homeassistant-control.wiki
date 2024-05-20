@@ -62,7 +62,7 @@ Therefore, manually set schedules are required for automations, which is my case
 
 ### Low Rate Schedule
 
-Schedule that defines time periods when provider tariff is cheap or expensive, similar to an economy tariff. Used to control an automation that enables charging of the battery at the cheap rate period [Octopus Tariff Battery Mode Control](../blob/main/automations/tariff_mode_control.yaml).
+Schedule that defines time periods when provider tariff is peak or off peak (effectively expensive or cheaper - high rate or low rate). Used to control an automation that enables charging of the battery at the cheap rate period [Octopus Tariff Battery Mode Control](../blob/main/automations/tariff_mode_control.yaml). This particular schedule helper means `low rate` == `cheap` == `off peak`.
 
 | HA name | Affects |
 |---------|---------|
